@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="CredLink Concept Preview">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11152B"/>
+      <stop offset="65%" stop-color="#222548"/>
+      <stop offset="100%" stop-color="#401C2A"/>
+    </linearGradient>
+    <linearGradient id="link2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#91B9E8"/>
+      <stop offset="50%" stop-color="#A99AF5"/>
+      <stop offset="100%" stop-color="#E9B9D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <circle cx="400" cy="250" r="190" fill="#5146D8" fill-opacity="0.2"/>
+  <g stroke="url(#link2)" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.55">
+    <line x1="170" y1="140" x2="400" y2="250"/>
+    <line x1="630" y1="140" x2="400" y2="250"/>
+    <line x1="170" y1="360" x2="400" y2="250"/>
+    <line x1="630" y1="360" x2="400" y2="250"/>
+  </g>
+  <g fill="#11152B" stroke="#C6CBD2" stroke-opacity="0.32" stroke-width="1.2">
+    <rect x="114" y="110" width="116" height="58" rx="10"/>
+    <rect x="570" y="110" width="116" height="58" rx="10"/>
+    <rect x="114" y="332" width="116" height="58" rx="10"/>
+    <rect x="570" y="332" width="116" height="58" rx="10"/>
+  </g>
+  <rect x="132" y="135" width="46" height="6" rx="3" fill="#91B9E8"/>
+  <rect x="588" y="135" width="46" height="6" rx="3" fill="#E9B9D0"/>
+  <rect x="132" y="357" width="46" height="6" rx="3" fill="#A99AF5"/>
+  <rect x="588" y="357" width="46" height="6" rx="3" fill="#C62E48"/>
+
+  <!-- Interlocking Chain Emblem + Card -->
+  <rect x="268" y="170" width="264" height="160" rx="16" fill="#11152B" stroke="url(#link2)" stroke-width="1.8"/>
+  <circle cx="384" cy="222" r="15" fill="none" stroke="#A99AF5" stroke-width="2.5"/>
+  <circle cx="416" cy="222" r="15" fill="none" stroke="#E9B9D0" stroke-width="2.5"/>
+  <text x="400" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="28" fill="#F5F4FF" letter-spacing="3">CREDLINK</text>
+  <text x="400" y="300" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#E9B9D0" letter-spacing="2">EDITABLE PROJECT ENTRY</text>
+</svg>

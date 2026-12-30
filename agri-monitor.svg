@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Agri Monitor Arduino Preview">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11152B"/>
+      <stop offset="60%" stop-color="#1F2848"/>
+      <stop offset="100%" stop-color="#401C2A"/>
+    </linearGradient>
+    <linearGradient id="wave6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#91B9E8"/>
+      <stop offset="50%" stop-color="#A99AF5"/>
+      <stop offset="100%" stop-color="#E9B9D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <circle cx="670" cy="110" r="160" fill="#A99AF5" fill-opacity="0.16"/>
+
+  <text x="58" y="68" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#E9B9D0" letter-spacing="2">ARDUINO AGRICULTURAL MONITORING</text>
+  <text x="58" y="102" font-family="system-ui, sans-serif" font-weight="700" font-size="25" fill="#F5F4FF">Agri Monitor Telemetry</text>
+
+  <rect x="58" y="134" width="446" height="296" rx="14" fill="#11152B" fill-opacity="0.86" stroke="#A99AF5" stroke-opacity="0.38"/>
+  <g stroke="#C6CBD2" stroke-opacity="0.12" stroke-width="1">
+    <line x1="88" y1="196" x2="474" y2="196"/><line x1="88" y1="256" x2="474" y2="256"/>
+    <line x1="88" y1="316" x2="474" y2="316"/><line x1="88" y1="376" x2="474" y2="376"/>
+  </g>
+  <path d="M88 320 C140 280, 178 240, 228 262 C278 284, 314 198, 372 222 C412 238, 438 192, 474 204" fill="none" stroke="url(#wave6)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M88 358 C144 338, 186 312, 240 326 C294 340, 336 278, 392 292 C428 300, 448 274, 474 280" fill="none" stroke="#C62E48" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="372" cy="222" r="6" fill="#F5F4FF" stroke="#E9B9D0" stroke-width="3"/>
+
+  <rect x="528" y="134" width="214" height="136" rx="14" fill="#F5F4FF"/>
+  <circle cx="566" cy="180" r="18" fill="#11152B"/>
+  <path d="M560 187 C560 176, 570 171, 574 171 C574 178, 569 187, 560 187 Z" fill="none" stroke="#E9B9D0" stroke-width="2"/>
+  <text x="598" y="178" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#11152B">Field Unit</text>
+  <text x="598" y="196" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#5146D8">ARDUINO NODE</text>
+  <rect x="554" y="220" width="160" height="8" rx="4" fill="#E9B9D0"/>
+  <rect x="554" y="236" width="114" height="8" rx="4" fill="#A99AF5"/>
+
+  <rect x="528" y="294" width="214" height="136" rx="14" fill="#401C2A" fill-opacity="0.72" stroke="#E9B9D0" stroke-opacity="0.45"/>
+  <text x="554" y="332" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E9B9D0" letter-spacing="1.4">MONITORING STATUS</text>
+  <circle cx="562" cy="362" r="5" fill="#91B9E8"/>
+  <text x="578" y="366" font-family="system-ui, sans-serif" font-size="13" fill="#F5F4FF" font-weight="600">Continuous Readout</text>
+  <text x="554" y="394" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C6CBD2">Hardware Prototype</text>
+</svg>
