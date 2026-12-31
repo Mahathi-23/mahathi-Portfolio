@@ -20,7 +20,7 @@
    * validates all inputs and offers a ready-to-send prefilled email link.
    */
  const CONTACT_FORM_CONFIG = {
-    endpoint: 'https://formsubmit.co/ajax/mahathisj28@gmail.com',
+    endpoint: 'https://formspree.io/f/mbgybapv',
     recipientEmail: 'mahathisj28@gmail.com',
 };
 
