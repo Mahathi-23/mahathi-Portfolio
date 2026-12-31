@@ -323,7 +323,7 @@
       const mailtoHref = `mailto:${CONTACT_FORM_CONFIG.recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
 
       // If endpoint is not configured or running directly from disk, provide clean mailto handoff
-      if (!CONTACT_FORM_CONFIG.endpoint || window.location.protocol === 'file:') {
+     if (!CONTACT_FORM_CONFIG.endpoint || window.location.protocol === 'file:') {
         showFormFeedback(
           'success',
           'Your message passed validation! Direct email service endpoint is ready to be configured in js/script.js — meanwhile, you can send this message right away via your email app.',
