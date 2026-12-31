@@ -19,10 +19,10 @@
    * While `endpoint` is empty (or when opened directly via file://), the form
    * validates all inputs and offers a ready-to-send prefilled email link.
    */
-  const CONTACT_FORM_CONFIG = {
-    endpoint: '',
+ const CONTACT_FORM_CONFIG = {
+    endpoint: 'https://formsubmit.co/ajax/mahathisj28@gmail.com',
     recipientEmail: 'mahathisj28@gmail.com',
-  };
+};
 
   /* ---------- Utilities ---------- */
   let toastTimer = null;
