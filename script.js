@@ -358,13 +358,17 @@
           'Thank you for reaching out! Your message has been sent successfully. Mahathi will get back to you soon.',
           null
         );
-      } catch (err) {
-        showFormFeedback(
-          'error',
-          'Could not deliver through the configured form endpoint right now. You can send your message directly using your email app below.',
-          mailtoHref
-        );
-      } finally {
+       } catch (err) {
+
+    console.error("CONTACT FORM ERROR:", err);
+
+    showFormFeedback(
+        'error',
+        'Email delivery failed: ' + err.message,
+        mailtoHref
+    );
+
+}finally {
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.innerHTML = originalText;
